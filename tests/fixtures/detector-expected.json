@@ -1,0 +1,513 @@
+{
+  "fast dab 0.2s": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "very fast dab 0.08s": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 33.76874479455818,
+        "time": 0.1
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "near-threshold dab 0.3s": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 7.504165509901821,
+        "time": 0.26666666666666666
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "slow dab 1.5s": {
+    "events": [
+      {
+        "kind": "slow",
+        "side": "Left",
+        "speed": 1.5008331019803687,
+        "time": 1.1
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "fast right dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Right",
+        "speed": 8.442186198639547,
+        "time": 0.23333333333333334
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Right",
+      "sweepInfo": null
+    }
+  },
+  "held dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "dab release dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      },
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852728,
+        "time": 2.033333333333333
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "fast drop after dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "fast swipe left": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 5.625,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "fast swipe right": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Right",
+        "speed": 5.625,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "slow swipe": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "swipe left right down": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 5.625,
+        "time": 0.2
+      },
+      {
+        "kind": "half",
+        "side": "Right",
+        "speed": 9.75,
+        "time": 0.6166666666666667
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "small sweeps back and forth": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 3.0,
+        "time": 0.26666666666666666
+      },
+      {
+        "kind": "half",
+        "side": "Right",
+        "speed": 6.0,
+        "time": 0.5833333333333333
+      },
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 6.0,
+        "time": 0.9666666666666666
+      },
+      {
+        "kind": "half",
+        "side": "Right",
+        "speed": 6.0,
+        "time": 1.3499999999999999
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "T pose and arms up": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "one arm swipe": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "walking whole body": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "walking into held dab": {
+    "events": [
+      {
+        "kind": "slow",
+        "side": "Left",
+        "speed": 6.661338147750939e-15,
+        "time": 0.03333333333333333
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "hidden wrist": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": null
+    }
+  },
+  "hidden shoulder": {
+    "events": [],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": null
+    }
+  },
+  "nose hidden": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "scaled down body": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "tilted body": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852731,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "threshold 1.0": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 1.5008331019803687,
+        "time": 1.1
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "threshold 8.0": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "half threshold 0.8": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 1.8750000000000004,
+        "time": 0.3333333333333333
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "half threshold 4.0": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 5.625,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "jittered fast dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.773870478642094,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.26674195515346766,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "jittered held dab": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.353798815727854,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.37740203391840654,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "swipe into full dab": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 5.625,
+        "time": 0.2
+      },
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 9.576174862647408,
+        "time": 0.5499999999999999
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": "Left",
+      "sweepInfo": null
+    }
+  },
+  "dab then slow drop": {
+    "events": [
+      {
+        "kind": "dab",
+        "side": "Left",
+        "speed": 11.256248264852726,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  },
+  "scaled half sweep": {
+    "events": [
+      {
+        "kind": "half",
+        "side": "Left",
+        "speed": 5.625,
+        "time": 0.2
+      }
+    ],
+    "final": {
+      "speed": 0.0,
+      "poseSide": null,
+      "sweepInfo": {
+        "side": "Left",
+        "distance": 0.0,
+        "speed": 0.0
+      }
+    }
+  }
+}
